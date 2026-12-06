@@ -6,4 +6,11 @@
     </style>
 
     <style name="Theme.ConstructionTracker" parent="Base.Theme.ConstructionTracker" />
+
+    <style name="Theme.ConstructionTracker.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/white</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_cone</item>
+        <!-- Theme the activity switches to once the splash is dismissed -->
+        <item name="postSplashScreenTheme">@style/Theme.ConstructionTracker</item>
+    </style>
 </resources>

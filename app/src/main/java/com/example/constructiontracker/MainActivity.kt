@@ -9,9 +9,11 @@ import android.widget.Button
 import android.content.Intent
 import timber.log.Timber
 import kotlin.jvm.java
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
+        installSplashScreen()
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.main_activity)
@@ -47,6 +49,6 @@ class MainActivity : AppCompatActivity() {
                 Intent(this, PlaceMarkMapActivity::class.java)
             )
         }
-
+        AppData.initialize(this)
     }
 }
